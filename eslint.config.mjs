@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Agente local: proyecto Node independiente con su propio package.json
+    "agente/**",
   ]),
 ]);
 

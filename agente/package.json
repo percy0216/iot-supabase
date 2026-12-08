@@ -1,0 +1,21 @@
+{
+  "name": "asegurala-agente",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agente local: puente entre Supabase, el Arduino (relé) y el biométrico ZKTeco MB10-VL",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env index.mjs",
+    "simular": "node --env-file=.env index.mjs --simular",
+    "probar-arduino": "node --env-file=.env probar.mjs arduino",
+    "probar-biometrico": "node --env-file=.env probar.mjs biometrico"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "node-zklib": "^1.3.0",
+    "serialport": "^13.0.0"
+  }
+}
